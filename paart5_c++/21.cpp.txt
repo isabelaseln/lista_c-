@@ -1,0 +1,19 @@
+#include <iostream>
+using namespace std;
+
+int main() {
+    int numeros[5];
+    int soma = 0;
+
+    for (int i = 0; i < 5; i++) {
+        cout << "Digite o valor " << i + 1 << ": ";
+        cin >> numeros[i];
+        soma += numeros[i];
+    }
+
+    double media = soma / 5.0;
+
+    cout << "Media: " << media << endl;
+
+    return 0;
+}
